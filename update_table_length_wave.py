@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-"""Update the <TableLengthWave> block in XML .rsp metadata from CSV."""
-
 import argparse
 import csv
 import shutil
@@ -10,12 +7,12 @@ from pathlib import Path
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Replace the <TableLengthWave> block in an XML .rsp file using CSV data.")
-    parser.add_argument("--xml", "-x", required=True, help="Path to source XML/.rsp file.")
-    parser.add_argument("--csv", "-c", required=True, help="Path to CSV file with WaveLength data.")
-    parser.add_argument("--output", "-o", help="Output XML file path. If omitted, overwrites the source file.")
-    parser.add_argument("--backup", action="store_true", help="Keep a backup copy of the original XML file.")
-    parser.add_argument("--encoding", default="cp1251", help="Output encoding (default: cp1251).")
+        description="Заменяет блок <TableLengthWave> в XML-файле .rsp из CSV.")
+    parser.add_argument("--xml", "-x", required=True, help="Путь к исходному XML/.rsp файлу.")
+    parser.add_argument("--csv", "-c", required=True, help="Путь к CSV файлу с данными длин волн.")
+    parser.add_argument("--output", "-o", help="Путь для сохранения результата. Если не указан, перезаписывает исходный файл.")
+    parser.add_argument("--backup", action="store_true", help="Создать резервную копию оригинального XML файла.")
+    parser.add_argument("--encoding", default="cp1251", help="Кодировка сохранения (по умолчанию: cp1251).")
     return parser.parse_args()
 
 
