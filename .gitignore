@@ -1,0 +1,15 @@
+# Ignore technical specification file
+Technical_Specification.md
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+test_*.rsp
