@@ -132,7 +132,7 @@ def infer_header_roles(headers: list[str], rows: list[dict[str, str]]) -> list[s
         mapped[channel_header] = "ChannelNumber"
         remaining.discard(channel_header)
 
-    delta_header = choose_best("WaveDelta", score_delta)
+    delta_header = choose_best(score_delta)
     if delta_header:
         mapped[delta_header] = "WaveDelta"
         remaining.discard(delta_header)
